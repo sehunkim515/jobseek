@@ -1,0 +1,180 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/materials/floor_wood.tres" id="1_jtbft"]
+[ext_resource type="Material" path="res://assets/materials/ceiling_plaster.tres" id="2_pl7h7"]
+[ext_resource type="Material" path="res://assets/materials/wall_plaster.tres" id="3_f84ka"]
+[ext_resource type="Material" path="res://assets/materials/paint_trim.tres" id="4_qts84"]
+[ext_resource type="Script" path="res://scripts/room/room_details.gd" id="det_script"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_7vw4o"]
+size = Vector3(3.4, 0.1, 3.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jk02q"]
+size = Vector3(3.4, 0.1, 3.9)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qxney"]
+size = Vector3(3.4, 0.1, 3.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ydtql"]
+size = Vector3(3.4, 0.1, 3.9)
+
+[sub_resource type="BoxMesh" id="BoxMesh_txhxw"]
+size = Vector3(3.4, 2.4, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jkcyo"]
+size = Vector3(3.4, 2.4, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_w8t0q"]
+size = Vector3(3.4, 2.4, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0vgjg"]
+size = Vector3(3.4, 2.4, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dkrhs"]
+size = Vector3(0.2, 2.4, 3.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6ed4b"]
+size = Vector3(0.2, 2.4, 3.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_woft1"]
+size = Vector3(0.2, 0.9, 3.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kkvc7"]
+size = Vector3(0.2, 0.9, 3.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3qukb"]
+size = Vector3(0.2, 0.4, 3.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gdwby"]
+size = Vector3(0.2, 0.4, 3.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ono5f"]
+size = Vector3(0.2, 1.1, 0.55)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fptrh"]
+size = Vector3(0.2, 1.1, 0.55)
+
+[sub_resource type="BoxMesh" id="BoxMesh_j0jh8"]
+size = Vector3(0.2, 1.1, 1.95)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rcjp2"]
+size = Vector3(0.2, 1.1, 1.95)
+
+[sub_resource type="BoxMesh" id="BoxMesh_p6fwx"]
+size = Vector3(3, 0.08, 0.012)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ailwh"]
+size = Vector3(3, 0.08, 0.012)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hdfhs"]
+size = Vector3(0.012, 0.08, 3.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ymksv"]
+size = Vector3(0.012, 0.08, 3.5)
+
+[node name="RoomShell" type="StaticBody3D" unique_id=1878654185]
+editor_description = "PLACEHOLDER: primitive stand-in at real size. Replace the mesh children with the .glb from assets/models/ and keep or redo the collision shapes."
+
+[node name="Floor" type="MeshInstance3D" parent="." unique_id=494945843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
+material_override = ExtResource("1_jtbft")
+mesh = SubResource("BoxMesh_7vw4o")
+
+[node name="FloorCol" type="CollisionShape3D" parent="." unique_id=1352268794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
+shape = SubResource("BoxShape3D_jk02q")
+
+[node name="Ceiling" type="MeshInstance3D" parent="." unique_id=156295436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.45, 0)
+material_override = ExtResource("2_pl7h7")
+mesh = SubResource("BoxMesh_qxney")
+
+[node name="CeilingCol" type="CollisionShape3D" parent="." unique_id=430162642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.45, 0)
+shape = SubResource("BoxShape3D_ydtql")
+
+[node name="WallNorth" type="MeshInstance3D" parent="." unique_id=847135060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, -1.85)
+material_override = ExtResource("3_f84ka")
+mesh = SubResource("BoxMesh_txhxw")
+
+[node name="WallNorthCol" type="CollisionShape3D" parent="." unique_id=40363533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, -1.85)
+shape = SubResource("BoxShape3D_jkcyo")
+
+[node name="WallSouth" type="MeshInstance3D" parent="." unique_id=77266346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 1.85)
+material_override = ExtResource("3_f84ka")
+mesh = SubResource("BoxMesh_w8t0q")
+
+[node name="WallSouthCol" type="CollisionShape3D" parent="." unique_id=1279748630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 1.85)
+shape = SubResource("BoxShape3D_0vgjg")
+
+[node name="WallEast" type="MeshInstance3D" parent="." unique_id=1046020393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 1.2, 0)
+material_override = ExtResource("3_f84ka")
+mesh = SubResource("BoxMesh_dkrhs")
+
+[node name="WallEastCol" type="CollisionShape3D" parent="." unique_id=1468290916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 1.2, 0)
+shape = SubResource("BoxShape3D_6ed4b")
+
+[node name="WallWestLow" type="MeshInstance3D" parent="." unique_id=344837918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 0.45, 0)
+material_override = ExtResource("3_f84ka")
+mesh = SubResource("BoxMesh_woft1")
+
+[node name="WallWestLowCol" type="CollisionShape3D" parent="." unique_id=689891154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 0.45, 0)
+shape = SubResource("BoxShape3D_kkvc7")
+
+[node name="WallWestHigh" type="MeshInstance3D" parent="." unique_id=1565021812]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 2.2, 0)
+material_override = ExtResource("3_f84ka")
+mesh = SubResource("BoxMesh_3qukb")
+
+[node name="WallWestHighCol" type="CollisionShape3D" parent="." unique_id=850027600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 2.2, 0)
+shape = SubResource("BoxShape3D_gdwby")
+
+[node name="WallWestN" type="MeshInstance3D" parent="." unique_id=456515449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 1.45, -1.475)
+material_override = ExtResource("3_f84ka")
+mesh = SubResource("BoxMesh_ono5f")
+
+[node name="WallWestNCol" type="CollisionShape3D" parent="." unique_id=125702197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 1.45, -1.475)
+shape = SubResource("BoxShape3D_fptrh")
+
+[node name="WallWestS" type="MeshInstance3D" parent="." unique_id=417348587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 1.45, 0.775)
+material_override = ExtResource("3_f84ka")
+mesh = SubResource("BoxMesh_j0jh8")
+
+[node name="WallWestSCol" type="CollisionShape3D" parent="." unique_id=1064147174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 1.45, 0.775)
+shape = SubResource("BoxShape3D_rcjp2")
+
+[node name="SkirtN" type="MeshInstance3D" parent="." unique_id=2035132506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, -1.744)
+material_override = ExtResource("4_qts84")
+mesh = SubResource("BoxMesh_p6fwx")
+
+[node name="SkirtS" type="MeshInstance3D" parent="." unique_id=1608807813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 1.744)
+material_override = ExtResource("4_qts84")
+mesh = SubResource("BoxMesh_ailwh")
+
+[node name="SkirtE" type="MeshInstance3D" parent="." unique_id=1020816665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.494, 0.04, 0)
+material_override = ExtResource("4_qts84")
+mesh = SubResource("BoxMesh_hdfhs")
+
+[node name="SkirtW" type="MeshInstance3D" parent="." unique_id=2140774771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.494, 0.04, 0)
+material_override = ExtResource("4_qts84")
+mesh = SubResource("BoxMesh_ymksv")
+
+[node name="RoomDetails" type="Node3D" parent="."]
+script = ExtResource("det_script")

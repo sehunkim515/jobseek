@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/paint004/paint004_color.jpg" id="1_xddsl"]
+[ext_resource type="Texture2D" path="res://assets/textures/paint004/paint004_normalgl.jpg" id="2_pl37q"]
+[ext_resource type="Texture2D" path="res://assets/textures/paint004/paint004_roughness.jpg" id="3_5mmtc"]
+
+[resource]
+albedo_color = Color(1, 0.98, 0.95, 1)
+albedo_texture = ExtResource("1_xddsl")
+roughness = 0.7
+roughness_texture = ExtResource("3_5mmtc")
+normal_enabled = true
+normal_texture = ExtResource("2_pl37q")
+uv1_scale = Vector3(2, 2, 2)
+uv1_triplanar = true
+texture_filter = 5

@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/paper001/paper001_color.jpg" id="1_b377k"]
+[ext_resource type="Texture2D" path="res://assets/textures/paper001/paper001_normalgl.jpg" id="2_cgk1d"]
+[ext_resource type="Texture2D" path="res://assets/textures/paper001/paper001_roughness.jpg" id="3_vaxnx"]
+
+[resource]
+albedo_color = Color(0.14, 0.19, 0.38, 1)
+albedo_texture = ExtResource("1_b377k")
+roughness_texture = ExtResource("3_vaxnx")
+normal_enabled = true
+normal_texture = ExtResource("2_cgk1d")
+uv1_scale = Vector3(3, 3, 3)
+uv1_triplanar = true
+texture_filter = 5

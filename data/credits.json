@@ -1,0 +1,72 @@
+{
+	"sections": [
+		{
+			"head": "CREDITS_GAME",
+			"lines": [
+				"취준 시뮬레이터"
+			]
+		},
+		{
+			"head": "CREDITS_DEVELOPER",
+			"lines": [
+				"nooffergames"
+			]
+		},
+		{
+			"head": "CREDITS_ENGINE",
+			"lines": [
+				"Godot Engine 4.7 · MIT License · © 2014-present Godot Engine contributors, © 2007-2014 Juan Linietsky, Ariel Manzur"
+			]
+		},
+		{
+			"head": "CREDITS_FONTS",
+			"lines": [
+				"Pretendard · © 2021 Kil Hyung-jin · SIL Open Font License 1.1",
+				"Nanum Gothic · © 2010 NHN Corporation · SIL Open Font License 1.1",
+				"IBM Plex Sans KR · © 2017 IBM Corp. · SIL Open Font License 1.1",
+				"Jua · © 2018 The Jua Project Authors · SIL Open Font License 1.1",
+				"Black Han Sans · © 2015 The Black Han Sans Project Authors · SIL Open Font License 1.1"
+			]
+		},
+		{
+			"head": "CREDITS_ART",
+			"lines": [
+				"3D 모델 · 상품 사진 · 앱 아이콘 · 회사 로고 · 창밖 사진: AI 생성 에셋",
+				"방 재질 텍스처: ambientCG (CC0)",
+				"UI 아이콘: Lucide · ISC License"
+			]
+		},
+		{
+			"head": "CREDITS_THANKS",
+			"lines": [
+				"플레이해 주셔서 감사합니다."
+			]
+		}
+	],
+	"license_files": [
+		[
+			"Pretendard",
+			"res://assets/ui/fonts/OFL-Pretendard.txt"
+		],
+		[
+			"Nanum Gothic",
+			"res://assets/ui/fonts/nanum_gothic/OFL.txt"
+		],
+		[
+			"IBM Plex Sans KR",
+			"res://assets/ui/fonts/ibm_plex_kr/OFL.txt"
+		],
+		[
+			"Jua",
+			"res://assets/ui/fonts/jua/OFL.txt"
+		],
+		[
+			"Black Han Sans",
+			"res://assets/ui/fonts/black_han_sans/OFL.txt"
+		],
+		[
+			"Lucide",
+			"res://assets/ui/icons/LICENSE-lucide.txt"
+		]
+	]
+}

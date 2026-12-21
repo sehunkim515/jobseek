@@ -1,0 +1,193 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_fuf3a"]
+[ext_resource type="Script" path="res://scripts/room/weather.gd" id="w_weather"]
+[ext_resource type="Environment" path="res://assets/env/room_environment.tres" id="2_pibwh"]
+[ext_resource type="PackedScene" path="res://scenes/room/room_shell.tscn" id="3_c6pm6"]
+[ext_resource type="PackedScene" path="res://scenes/room/window.tscn" id="4_5he1u"]
+[ext_resource type="PackedScene" path="res://scenes/props/door.tscn" id="5_5poiv"]
+[ext_resource type="PackedScene" path="res://scenes/props/desk.tscn" id="6_2cjbq"]
+[ext_resource type="PackedScene" path="res://scenes/props/chair.tscn" id="7_chjal"]
+[ext_resource type="PackedScene" path="res://scenes/props/monitor.tscn" id="8_cjqg0"]
+[ext_resource type="PackedScene" path="res://scenes/props/keyboard.tscn" id="10_txyw0"]
+[ext_resource type="PackedScene" path="res://scenes/props/mouse.tscn" id="11_vc5cj"]
+[ext_resource type="PackedScene" path="res://scenes/props/phone.tscn" id="12_nvyfr"]
+[ext_resource type="PackedScene" path="res://scenes/props/desk_lamp.tscn" id="14_j2jfr"]
+[ext_resource type="PackedScene" path="res://scenes/props/pc_case.tscn" id="15_bjg73"]
+[ext_resource type="PackedScene" path="res://scenes/props/bookshelf.tscn" id="16_bu4jf"]
+[ext_resource type="PackedScene" path="res://scenes/props/webcam.tscn" id="17_o7ddy"]
+[ext_resource type="PackedScene" path="res://scenes/props/trash_bin.tscn" id="18_0loja"]
+[ext_resource type="PackedScene" path="res://scenes/props/bed.tscn" id="19_ids8r"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="20_dnhof"]
+[ext_resource type="PackedScene" path="res://scenes/ui/post_fx.tscn" id="22_augu2"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="24_kf5aa"]
+[ext_resource type="PackedScene" path="res://scenes/ui/desktop_overlay.tscn" id="26_e755i"]
+[ext_resource type="PackedScene" path="res://scenes/ui/narrator.tscn" id="28_od4ux"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="30_1epgm"]
+[ext_resource type="PackedScene" path="res://scenes/ui/collapse_screen.tscn" id="32_r4e17"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ending_screen.tscn" id="34_mlv25"]
+[ext_resource type="PackedScene" path="res://scenes/ui/debug_overlay.tscn" id="36_gdvew"]
+
+[sub_resource type="CylinderMesh" id="Cyl_fixture"]
+top_radius = 0.17
+bottom_radius = 0.15
+height = 0.035
+radial_segments = 32
+
+[sub_resource type="StandardMaterial3D" id="Mat_fixture"]
+albedo_color = Color(0.96, 0.95, 0.92, 1)
+emission_enabled = true
+emission = Color(1, 0.9, 0.75, 1)
+emission_energy_multiplier = 0.15
+roughness = 0.5
+
+[node name="Main" type="Node3D" unique_id=3051703]
+script = ExtResource("1_fuf3a")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=399086076]
+environment = ExtResource("2_pibwh")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=644453806]
+transform = Transform3D(0.38723248, 0.4575521, -0.80043554, 0, 0.86816823, 0.49627006, 0.9219821, -0.19217189, 0.33618292, 0, 0, 0)
+light_color = Color(1, 0.96, 0.9, 1)
+light_energy = 2.2
+shadow_enabled = true
+shadow_bias = 0.03
+directional_shadow_max_distance = 8.0
+
+[node name="WindowFill" type="SpotLight3D" parent="." unique_id=669153093]
+transform = Transform3D(-0.14834046, 0.5628838, -0.81311566, 0, 0.8222124, 0.56918097, 0.9889364, 0.084432565, -0.12196735, -1.3, 1.9, -0.7)
+light_color = Color(0.86, 0.91, 1, 1)
+light_energy = 1.6
+spot_range = 4.5
+spot_angle = 65.0
+
+[node name="Weather" type="Node" parent="." unique_id=771200001]
+script = ExtResource("w_weather")
+
+[node name="CeilingLight" type="OmniLight3D" parent="." unique_id=771200002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.28, 0)
+visible = false
+light_color = Color(1, 0.88, 0.74, 1)
+light_energy = 0.0
+shadow_enabled = true
+omni_range = 4.6
+omni_attenuation = 0.8
+
+[node name="Fixture" type="MeshInstance3D" parent="CeilingLight" unique_id=771200003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+material_override = SubResource("Mat_fixture")
+cast_shadow = 0
+mesh = SubResource("Cyl_fixture")
+
+[node name="RoomShell" type="StaticBody3D" parent="." unique_id=1878654185 instance=ExtResource("3_c6pm6")]
+
+[node name="Window" type="StaticBody3D" parent="." unique_id=823102231 instance=ExtResource("4_5he1u")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 1.45, -0.7)
+
+[node name="FrontDoor" type="StaticBody3D" parent="." unique_id=1207707528 instance=ExtResource("5_5poiv")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.9, 0, 1.73)
+
+[node name="Desk" type="StaticBody3D" parent="." unique_id=244654119 instance=ExtResource("6_2cjbq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0, -1.45)
+
+[node name="Chair" type="StaticBody3D" parent="." unique_id=1892319995 instance=ExtResource("7_chjal")]
+transform = Transform3D(0.9945219, 0, 0.104528464, 0, 1, 0, -0.104528464, 0, 0.9945219, -0.6, 0, -0.98)
+
+[node name="Monitor" type="StaticBody3D" parent="." unique_id=917169228 instance=ExtResource("8_cjqg0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.75, -1.58)
+
+[node name="Keyboard" type="StaticBody3D" parent="." unique_id=440571209 instance=ExtResource("10_txyw0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.75, -1.33)
+
+[node name="Mouse" type="StaticBody3D" parent="." unique_id=2030487454 instance=ExtResource("11_vc5cj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0.75, -1.33)
+
+[node name="Phone" type="StaticBody3D" parent="." unique_id=1512090166 instance=ExtResource("12_nvyfr")]
+transform = Transform3D(0.9781476, 0, 0.2079117, 0, 1, 0, -0.2079117, 0, 0.9781476, -0.98, 0.75, -1.3)
+
+[node name="DeskLamp" type="StaticBody3D" parent="." unique_id=707832323 instance=ExtResource("14_j2jfr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.07, 0.75, -1.62)
+
+[node name="PCCase" type="StaticBody3D" parent="." unique_id=1940322795 instance=ExtResource("15_bjg73")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, -1.5)
+
+[node name="Bookshelf" type="StaticBody3D" parent="." unique_id=1729539050 instance=ExtResource("16_bu4jf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.05, 0, 1.6)
+
+[node name="Webcam" type="StaticBody3D" parent="." unique_id=404602689 instance=ExtResource("17_o7ddy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 1.175, -1.58)
+
+[node name="TrashBin" type="StaticBody3D" parent="." unique_id=1241758658 instance=ExtResource("18_0loja")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.58, 0, -1.55)
+
+[node name="Bed" type="StaticBody3D" parent="." unique_id=1636677513 instance=ExtResource("19_ids8r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0.74)
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=761812618 instance=ExtResource("20_dnhof")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0, 0.7)
+
+[node name="TrashSpawns" type="Node3D" parent="." unique_id=127513135]
+
+[node name="WindowSill" type="Marker3D" parent="TrashSpawns" unique_id=122877918 groups=["trash_spawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.42, 0.9, -0.45)
+metadata/in_webcam_view = true
+
+[node name="FloorMid" type="Marker3D" parent="TrashSpawns" unique_id=1090552731 groups=["trash_spawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0, 0)
+metadata/in_webcam_view = true
+
+[node name="FloorBedSide" type="Marker3D" parent="TrashSpawns" unique_id=1465943699 groups=["trash_spawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0, 0.9)
+metadata/in_webcam_view = true
+
+[node name="BedFoot" type="Marker3D" parent="TrashSpawns" unique_id=1876490866 groups=["trash_spawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 0.52, 1)
+metadata/in_webcam_view = true
+
+[node name="BedMid" type="Marker3D" parent="TrashSpawns" unique_id=1250804932 groups=["trash_spawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0.52, 0.45)
+metadata/in_webcam_view = true
+
+[node name="ShelfTop" type="Marker3D" parent="TrashSpawns" unique_id=1734381299 groups=["trash_spawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 1.8, 1.6)
+metadata/in_webcam_view = true
+
+[node name="UnderDesk" type="Marker3D" parent="TrashSpawns" unique_id=436125722 groups=["trash_spawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.95, 0, -1.45)
+metadata/in_webcam_view = false
+
+[node name="BesideBin" type="Marker3D" parent="TrashSpawns" unique_id=910173477 groups=["trash_spawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0, -1.45)
+metadata/in_webcam_view = false
+
+[node name="WakeSpot" type="Marker3D" parent="." unique_id=2030916685]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, 0.25, 0, 0.85)
+
+[node name="ParcelSpot" type="Marker3D" parent="." unique_id=1589295393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0, 1.35)
+
+[node name="Parcels" type="Node3D" parent="." unique_id=1589295394]
+
+[node name="ShelfItems" type="Node3D" parent="." unique_id=1589295395]
+
+[node name="TrashItems" type="Node3D" parent="." unique_id=1589295397]
+
+[node name="CharmSpot" type="Marker3D" parent="." unique_id=1589295396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.75, -1.55)
+
+[node name="PostFX" type="CanvasLayer" parent="." unique_id=582082081 instance=ExtResource("22_augu2")]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1868532150 instance=ExtResource("24_kf5aa")]
+
+[node name="DesktopOverlay" type="CanvasLayer" parent="." unique_id=901127855 instance=ExtResource("26_e755i")]
+
+[node name="Narrator" type="CanvasLayer" parent="." unique_id=1944869666 instance=ExtResource("28_od4ux")]
+
+[node name="PauseMenu" type="CanvasLayer" parent="." unique_id=23287445 instance=ExtResource("30_1epgm")]
+
+[node name="CollapseScreen" type="CanvasLayer" parent="." unique_id=2025920909 instance=ExtResource("32_r4e17")]
+
+[node name="EndingScreen" type="CanvasLayer" parent="." unique_id=915039529 instance=ExtResource("34_mlv25")]
+
+[node name="DebugOverlay" type="CanvasLayer" parent="." unique_id=523875257 instance=ExtResource("36_gdvew")]

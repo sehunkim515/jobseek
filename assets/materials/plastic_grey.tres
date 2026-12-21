@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/plastic010/plastic010_color.jpg" id="1_yyrqw"]
+[ext_resource type="Texture2D" path="res://assets/textures/plastic010/plastic010_normalgl.jpg" id="2_u1ge6"]
+[ext_resource type="Texture2D" path="res://assets/textures/plastic010/plastic010_roughness.jpg" id="3_pkhgw"]
+
+[resource]
+albedo_color = Color(0.3, 0.31, 0.33, 1)
+albedo_texture = ExtResource("1_yyrqw")
+roughness = 0.8
+roughness_texture = ExtResource("3_pkhgw")
+normal_enabled = true
+normal_texture = ExtResource("2_u1ge6")
+uv1_scale = Vector3(4, 4, 4)
+uv1_triplanar = true
+texture_filter = 5

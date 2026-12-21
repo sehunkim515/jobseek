@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/fabric030/fabric030_color.jpg" id="1_enrrt"]
+[ext_resource type="Texture2D" path="res://assets/textures/fabric030/fabric030_normalgl.jpg" id="2_ido7m"]
+[ext_resource type="Texture2D" path="res://assets/textures/fabric030/fabric030_roughness.jpg" id="3_rh6t2"]
+
+[resource]
+albedo_color = Color(0.85, 1.05, 1.4, 1)
+albedo_texture = ExtResource("1_enrrt")
+roughness_texture = ExtResource("3_rh6t2")
+normal_enabled = true
+normal_scale = 0.4
+normal_texture = ExtResource("2_ido7m")
+uv1_scale = Vector3(1.2, 1.2, 1.2)
+uv1_triplanar = true
+texture_filter = 5

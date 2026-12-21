@@ -1,0 +1,130 @@
+{
+	"list": [
+		{
+			"id": "first_application",
+			"name": "첫 지원",
+			"desc": "지원서를 처음 제출한다",
+			"stat": "applications",
+			"target": 1
+		},
+		{
+			"id": "application_factory",
+			"name": "지원서 공장",
+			"desc": "지원서를 모두 100장 제출한다",
+			"stat": "applications",
+			"target": 100
+		},
+		{
+			"id": "typo_hunter",
+			"name": "오타 사냥꾼",
+			"desc": "오류 없는 지원서를 20장 제출한다",
+			"stat": "perfect_applications",
+			"target": 20
+		},
+		{
+			"id": "first_pass",
+			"name": "서류 합격",
+			"desc": "서류에 처음 합격한다",
+			"stat": "document_passes",
+			"target": 1
+		},
+		{
+			"id": "rejection_proof",
+			"name": "거절 면역",
+			"desc": "서류에서 50번 떨어진다",
+			"stat": "document_fails",
+			"target": 50
+		},
+		{
+			"id": "interview_regular",
+			"name": "면접 단골",
+			"desc": "화상 면접을 10번 본다",
+			"stat": "interviews",
+			"target": 10
+		},
+		{
+			"id": "tidy",
+			"name": "깔끔한 배경",
+			"desc": "쓰레기를 다 치우고 면접을 5번 본다",
+			"stat": "clean_interviews",
+			"target": 5
+		},
+		{
+			"id": "hired",
+			"name": "최종 합격",
+			"desc": "최종 합격한다",
+			"stat": "hires",
+			"target": 1
+		},
+		{
+			"id": "hired_three",
+			"name": "합격 중독",
+			"desc": "최종 합격을 3번 한다",
+			"stat": "hires",
+			"target": 3
+		},
+		{
+			"id": "speed_hire",
+			"name": "스피드 합격",
+			"desc": "스피드 모드에서 최종 합격한다",
+			"stat": "speed_hires",
+			"target": 1
+		},
+		{
+			"id": "young_hire",
+			"name": "빠른 취업",
+			"desc": "27세 이하에 최종 합격한다",
+			"stat": "young_hires",
+			"target": 1
+		},
+		{
+			"id": "all_endings",
+			"name": "모든 결말",
+			"desc": "엔딩 6개를 모두 본다",
+			"stat": "endings_seen",
+			"target": 6
+		},
+		{
+			"id": "part_timer",
+			"name": "알바 인생",
+			"desc": "단기 알바를 30번 한다",
+			"stat": "part_time",
+			"target": 30
+		},
+		{
+			"id": "parcels",
+			"name": "택배 왔어요",
+			"desc": "택배를 20개 뜯는다",
+			"stat": "parcels",
+			"target": 20
+		},
+		{
+			"id": "ramen_master",
+			"name": "라면 장인",
+			"desc": "컵라면을 30개 먹는다",
+			"stat": "ramen",
+			"target": 30
+		},
+		{
+			"id": "ultra",
+			"name": "다해줌 VIP",
+			"desc": "Ultra 플랜을 산다",
+			"stat": "ultra",
+			"target": 1
+		},
+		{
+			"id": "sleeper",
+			"name": "잠이 보약",
+			"desc": "침대에서 10번 잔다",
+			"stat": "sleeps",
+			"target": 10
+		},
+		{
+			"id": "get_up",
+			"name": "다시 일어서기",
+			"desc": "5번 쓰러진다",
+			"stat": "collapses",
+			"target": 5
+		}
+	]
+}

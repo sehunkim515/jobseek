@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/fabric030/fabric030_color.jpg" id="1_c"]
+[ext_resource type="Texture2D" path="res://assets/textures/fabric030/fabric030_normalgl.jpg" id="2_c"]
+
+[resource]
+cull_mode = 2
+albedo_color = Color(1.45, 1.36, 1.18, 1)
+albedo_texture = ExtResource("1_c")
+roughness = 0.95
+normal_enabled = true
+normal_scale = 0.5
+normal_texture = ExtResource("2_c")
+uv1_scale = Vector3(2, 2, 2)
+uv1_triplanar = true
+texture_filter = 5

@@ -1,0 +1,366 @@
+keys,ko
+PROMPT_FORMAT,[E] {action}
+ACT_USE,사용하기
+ACT_CHECK,확인하기
+ACT_LIE_DOWN,잠자기
+ACT_BROWSE,살펴보기
+NOTICE_NOT_READY,아직 준비 중이에요.
+APP_JOB_SITE,취직천국
+APP_SHOP,총알배송몰
+APP_MAIL,메일
+APP_AI_PLAN,다해줌 AI
+APP_PROFILE,내 프로필
+DEBUG_COMPANY_TITLE,회사 이름 생성기 (F2)
+DATE_FORMAT,{year}년 {month}월
+MAIL_DATE_FORMAT,{year}.{mm}
+AGE_FORMAT,{age}세
+MONEY_FORMAT,{amount}원
+HUD_HEALTH,체력
+PAUSE_TITLE,일시정지
+PAUSE_RESUME,계속하기
+PAUSE_SETTINGS,설정
+PAUSE_TO_TITLE,타이틀로
+PAUSE_QUIT,게임 종료
+COLLAPSE_1,"야, 연락이 안 돼서 와봤더니 바닥에 쓰러져 있더라. 밥 좀 먹고 해."
+COLLAPSE_2,월세 받으러 왔다가 쓰러진 거 발견했어요. 놀랐잖아요.
+COLLAPSE_3,정말 조심해.
+COLLAPSE_3_WARN,다음엔 죽을 수도 있어! 진짜로!!
+ENDING_1,당신은 AI로 대체되었다
+ENDING_2,취준보다 먼저 끝난 수명
+ENDING_3,강제 퇴거
+ENDING_4,링크 한 번의 대가
+ENDING_5,"숙식 제공, 귀가 불가"
+ENDING_6,이력보다 긴 공백기
+ENDING_RETRY,다른 엔딩 도전하기
+ENDING_INFINITE,무한 모드 시작
+ENDING_TO_TITLE,처음으로
+ENDING_RECORD,{age}세 · 지원 {applications}번 · 면접 {interviews}번
+PROFILE_PERSONAL,인적사항
+PROFILE_EDUCATION,학력
+PROFILE_CAREER,경력
+PROFILE_ACTIVITIES,대외활동
+PROFILE_SKILLS,자격·어학·기술
+PROFILE_NAME,이름
+PROFILE_BIRTH,생년월일
+PROFILE_AGE,나이
+PROFILE_PHONE,연락처
+PROFILE_EMAIL,이메일
+PROFILE_ADDRESS,거주지
+PROFILE_HIGH_SCHOOL,고등학교
+PROFILE_UNIVERSITY,대학교
+PROFILE_MAJOR,주전공
+PROFILE_MINOR,부전공
+PROFILE_GPA,학점
+PROFILE_INTERN,인턴
+PROFILE_PART_TIME,아르바이트
+PROFILE_CLUB,동아리
+PROFILE_CONTEST,공모전
+PROFILE_VOLUNTEER,봉사
+PROFILE_OVERSEAS,해외 경험
+PROFILE_CERTIFICATES,자격증
+PROFILE_ENGLISH,영어능력시험
+PROFILE_CONVERSATION,영어 회화
+PROFILE_TOOLS,사용 가능 툴
+PROFILE_SPECIALTY,특기
+PROFILE_NONE,없음
+PROFILE_BIRTH_FORMAT,{year}년 {month}월 {day}일
+PROFILE_AGE_FORMAT,{age}세
+PROFILE_PERIOD_FORMAT,{from} ~ {to}
+PROFILE_YM_FORMAT,{year}.{month}
+PROFILE_MONTHS_FORMAT,{months}개월
+PROFILE_HOURS_FORMAT,{hours}시간
+PROFILE_SCORE_FORMAT,{score}점
+PROFILE_GPA_FORMAT,{gpa} / {max}
+PROFILE_GRADUATED,졸업
+HINT_MOVE,WASD로 이동하세요
+HINT_COMPUTER,컴퓨터에 다가가 E로 컴퓨터를 켜세요
+MAIL_DELETE,삭제
+MAIL_EMPTY,메일을 선택하세요
+APP_FIELD_COMPANY,지원 회사
+APP_FIELD_ROLE,지원 직무
+APP_FIELD_PERIOD,재학 기간
+APP_YEARS_FORMAT,{years}년
+REVIEW_DOC_TITLE,입사 지원서
+REVIEW_SECTION_POSTING,지원 정보
+REVIEW_SECTION_PERSONAL,인적사항
+REVIEW_SECTION_EDUCATION,학력
+REVIEW_SECTION_CAREER,경력
+REVIEW_SECTION_ACTIVITIES,대외활동
+REVIEW_SECTION_SKILLS,자격·어학·기술
+REVIEW_SECTION_COVER,자기소개서
+REVIEW_POSTING,지원 공고
+REVIEW_PROFILE,내 프로필
+REVIEW_SUBMIT,제출하기
+JOB_SEARCH_PLACEHOLDER,직무·회사 검색
+JOB_FILTER_ALL,전체 {count}
+JOB_FILTER_ROLE,{role} {count}
+JOB_TAB_POSTINGS,채용 공고
+JOB_TAB_PART_TIME,단기 알바
+JOB_DEADLINE_FORMAT,마감까지 {months}개월
+JOB_APPLIED,지원 완료
+JOB_APPLY,지원하기
+JOB_BACK_TO_LIST,목록
+JOB_DETAIL_ROLE,모집 직무: {role}
+JOB_COMPETITION_LOW,경쟁 낮음
+JOB_COMPETITION_NORMAL,경쟁 보통
+JOB_COMPETITION_HIGH,경쟁 높음
+JOB_LOADING,AI가 자기소개서 초안을 작성하고 있어요...
+JOB_SENT,지원이 완료되었습니다
+JOB_WORK_STATS,{seconds}초 · {pay} · 체력 {health}
+JOB_WORK_NOW,바로 근무
+JOB_SHIFTS_LEFT,이번 달 남은 근무 {n}/{max}
+JOB_WORKING,근무 중...
+PT_FLYERS,전단지 배포
+PT_CONVENIENCE_NIGHT,편의점 야간
+PT_LOGISTICS,물류센터
+JOB_INFO_WORK_TYPE,고용 형태
+JOB_INFO_HEADCOUNT,모집 인원
+JOB_INFO_LOCATION,근무지
+MAIL_FILTER_ALL,전체
+MAIL_FILTER_JOB,채용
+MAIL_FILTER_LIFE,생활
+MAIL_FILTER_PROMO,광고
+APP_FIELD_PHOTO,사진
+APP_PRIVATE,(비공개)
+REVIEW_GIVE_UP,지원 포기
+REVIEW_INFO_COMPANY,회사
+REVIEW_INFO_ROLE,직무
+JOB_INFO_REQUIREMENTS,자격 요건
+JOB_INFO_KEYWORDS,인재상
+JOB_INFO_MAJORS,우대 전공
+JOB_MAJOR_MATCH,내 전공
+JOB_INFO_EMPTY,협의 후 결정
+REVIEW_MAJORS,우대 전공
+JOB_REQ_BACHELOR,학사 이상
+JOB_REQ_MASTER,석사 이상
+JOB_REQ_ENGLISH,영어 {score}점 이상
+JOB_REQ_EXPERIENCE,관련 경력 {years}년 이상
+JOB_REQ_NEWCOMER,신입 가능
+INTERVIEW_DATE_FORMAT,{year}년 {month}월
+ACT_UNWRAP,꾹 눌러 택배 뜯기
+ACT_USE_ITEM,먹기/쓰기
+ACT_LOOK,보기
+ACT_CLEAN,치우기
+INTERVIEW_CALL_BANNER,면접 {s}초 전이에요. 컴퓨터 앞으로 가서 의자에 앉으세요.
+INTERVIEW_CLEAN_BANNER,카메라에 비치는 쓰레기를 치우세요. 남은 쓰레기 {n}개 · {s}초
+INTERVIEW_SCAN,AI 면접관이 배경을 스캔합니다
+INTERVIEW_TRASH_COUNT,쓰레기: {n}개
+INTERVIEW_TAG,{company} AI 면접관 {version}
+INTERVIEW_ME,나
+INTERVIEW_OVER,면접이 끝났다. 결과는 다음 달에 온다.
+INTERVIEW_NO_SHOW,면접에 들어가지 못했다.
+INTERVIEW_REASON_TRASH,(참고: 면접 배경의 정돈 상태가 평가에 영향을 주었습니다.)
+INTERVIEW_REASON_ANSWERS,(참고: 일부 답변이 기대와 달랐습니다.)
+INTERVIEW_REASON_NETWORK,(참고: 면접 중 통신 환경이 불안정했습니다.)
+INTERVIEW_REASON_LUCK,(참고: 이번에는 인연이 아니었습니다.)
+INTERVIEW_REASON_NO_SHOW,(참고: 면접 시간에 접속하지 않으셨습니다.)
+QTE_NET,인터넷 연결이 끊겼습니다!
+QTE_NET_BUTTON,재연결
+QTE_MUTE,음소거 상태로 말하고 있습니다!
+QTE_MUTE_BUTTON,음소거 해제
+QTE_KNOCK,똑똑. 누가 문을 두드린다!
+QTE_KNOCK_BUTTON,잠시만요
+QTE_FREEZE,화면이 멈췄습니다! 방향키를 순서대로 누르세요
+ENDING_1_AGAIN,또 AI로 대체되었습니다. ({n}번째)
+SHOP_DOORBELL,딩동. 택배가 왔다.
+SHOP_SHELVED,{item}. 선반에 올려 두었다.
+SHOP_SEARCH_PLACEHOLDER,오늘도 버틸 것을 검색하세요
+SHOP_CAT_ALL,전체
+SHOP_CAT_FOOD,식품
+SHOP_CAT_DRINK,음료
+SHOP_CAT_MEDICINE,의약품
+SHOP_CAT_ETC,기타
+SHOP_BALANCE,잔액 {money}
+SHOP_REVIEWS,구매 후기
+SHOP_DELIVERY_NORMAL,일반 배송
+SHOP_DELIVERY_NORMAL_INFO,무료 · {seconds}초 뒤 도착
+SHOP_DELIVERY_EXPRESS,초특급 총알배송
+SHOP_DELIVERY_EXPRESS_INFO,+{fee} · {seconds}초 뒤 도착
+SHOP_BUY,바로 구매
+SHOP_TOTAL,결제 금액 {money}
+SHOP_NO_MONEY,잔액이 부족해요
+SHOP_ORDERED,주문 완료! 문 앞에 두고 갈게요.
+SHOP_IN_TRANSIT,배송 중
+SHOP_TRANSIT_ITEM,{item} {seconds}초
+SHOP_AT_DOOR,문 앞 택배 {count}개
+SHOP_EXPRESS_TAG,총알
+EFFECT_HEAL,체력 +{heal}
+EFFECT_DRAIN,{months}개월간 체력 감소 ×{mult}
+EFFECT_CURE,{status} 치료
+EFFECT_NONE,효과 없음
+STATUS_COLD,몸살
+STATUS_HEARTBURN,속쓰림
+STATUS_GOT_COLD,몸살 기운이 있다. 체력이 빨리 준다.
+STATUS_EFFECT_FORMAT,{item} {months}개월
+ITEM_LEFT,{item}: {n}개 남음
+ITEM_USED_HEAL,{item}. 체력 +{heal}
+ITEM_USED_CURED,{item}. {status}이 나았다.
+ITEM_USED_HEARTBURN,{item}. 속이 쓰리다. 소화제가 필요하다.
+ITEM_USED_EFFECT,{item}. 당분간 덜 지칠 것 같다.
+ITEM_USED_NOTHING,{item}. 아무 일도 일어나지 않았다.
+ITEM_WATER,생수 2L
+ITEM_CUP_RAMEN,컵라면
+ITEM_TRIANGLE_KIMBAP,삼각김밥
+ITEM_LUNCH_BOX,편의점 도시락
+ITEM_MOM_SIDE_DISHES,엄마 반찬 세트
+ITEM_ENERGY_DRINK,에너지드링크
+ITEM_MULTIVITAMIN,종합비타민
+ITEM_COLD_MEDICINE,감기약
+ITEM_DIGESTIVE,소화제
+ITEM_LUCKY_CHARM,합격 기원 부적
+ITEM_WATER_DESC,물은 셀프. 인생도 셀프.
+ITEM_CUP_RAMEN_DESC,물만 부으면 3분. 세 번 연속이면 속이 항의합니다.
+ITEM_TRIANGLE_KIMBAP_DESC,포장 뜯기 난이도 상. 성공하면 김이 붙어 있습니다.
+ITEM_LUNCH_BOX_DESC,반찬이 네 칸. 오늘 가장 정돈된 것.
+ITEM_MOM_SIDE_DISHES_DESC,엄마 손맛 재현 세트. 엄마는 동봉되지 않습니다.
+ITEM_ENERGY_DRINK_DESC,지금 당장 힘이 납니다. 다음 달 일은 다음 달에.
+ITEM_MULTIVITAMIN_DESC,하루 한 알. 석 달은 덜 지칩니다.
+ITEM_COLD_MEDICINE_DESC,몸살에 듣는 약. 아플 시간도 없으니까요.
+ITEM_DIGESTIVE_DESC,속쓰림 진정. 컵라면 애호가 필수품.
+ITEM_LUCKY_CHARM_DESC,합격을 기원합니다. 기원까지만 합니다.
+AI_PLAN_IN_USE,사용 중
+AI_PLAN_BUY,구매하기
+AI_PLAN_LOWER,하위 플랜
+AI_PLAN_SHORT,잔액 부족
+AI_PLAN_ONE_TIME,한 번 결제로 평생
+AI_PLAN_ALL_BOUGHT,더 이상 구매할 수 있는 플랜이 없습니다. 이제 남은 건 당신뿐입니다.
+AI_PLAN_BOUGHT,{plan} 플랜 결제 완료! 다음 지원서부터 적용됩니다.
+AI_PLAN_START_FREE,무료로 시작하기
+AI_PLAN_SUBSCRIBED,{plan} 플랜 구독 완료!
+AI_PLAN_FREE,Free
+AI_PLAN_BASIC,Basic
+AI_PLAN_PRO,Pro
+AI_PLAN_ULTRA,Ultra
+AI_PLAN_TAGLINE,당신 대신 다 해줌. 합격 빼고.
+MONEY_TIP_NEXT,"다음 월세: {year}년 {month}월, {amount}"
+MONEY_TIP_ARREARS,"밀린 월세: {months}개월, {amount}"
+MAIL_PAY_ARREARS,밀린 월세 보내기
+MAIL_PAY_DONE,납부 완료
+MAIL_PAY_SHORT,잔액이 부족해요
+MAIL_PAY_TOTAL,보낼 금액 {amount}
+REVIEW_UPLOADING,지원서 업로드 중...
+REVIEW_REQUEST,AI에게 수정 요청 (남은 횟수 {left}/{max})
+REVIEW_REWRITING,AI가 다시 쓰는 중...
+REVIEW_NO_CHANGE,변경 사항 없음
+REVIEW_NOTICES,지원 유의사항
+REVIEW_SUMMARY,공고 요약
+REVIEW_KEYWORDS,인재상
+REVIEW_REQUIREMENTS,자격 요건
+STREAK_FORMAT,연속 완벽 {count}회
+TITLE_NAME,취준 시뮬레이터
+TITLE_NEW,새로 하기
+MODE_NORMAL,일반 모드
+MODE_SPEED,스피드 모드
+MODE_LIMIT,{age}세까지 취업
+RECORD_SPEED,SPEED
+TITLE_CONTINUE,이어 하기
+TITLE_INFINITE,무한 모드
+TITLE_SETTINGS,설정
+TITLE_QUIT,나가기
+TITLE_NEW_CONFIRM,이전 데이터는 삭제합니다.
+TITLE_INFINITE_ASK,이짓을 영원히 하시려고요?
+DIALOG_OK,확인
+DIALOG_CANCEL,취소
+DIALOG_CLOSE,닫기
+SETTINGS_TITLE,설정
+SETTINGS_SENSITIVITY,마우스 감도
+SETTINGS_VOLUME,음량
+SETTINGS_FULLSCREEN,전체 화면
+SETTINGS_CLOSE,닫기
+INTRO_LINE_1,당신은 {age}세 {school} 졸업생 {name}입니다.
+INTRO_LINE_2,목표는 {limit}세까지 취업하는 것입니다.
+INTRO_LINE_3,"월세랑 체력, 둘 중 하나만 바닥나도 게임 끝입니다."
+INTRO_LINE_4,"자소서는 다해줌 AI가 써 주니, 당신은 '검수만' 하세요."
+INTRO_START,시작하기
+ENDING_SCORE,SCORE {score}
+ENDING_BEST,BEST {score}
+ENDING_NEW_BEST,NEW BEST
+INTRO_LINE_5,(아마도요.)
+MAIL_TOAST_NEW,NEW MAIL
+MAIL_AI_SORT_ON,AI 알림 정리: 합격 소식만
+MAIL_AI_SORT_OFF,AI 알림 정리: 끔
+JOB_SCAM_BADGE,급구!!
+JOB_SCAM_CONFIRM,정말 지원할까요?
+JOB_SCAM_YES,지원하기
+JOB_SCAM_NO,취소
+JOB_AI_FOUND,다해줌 AI가 모은 공고 {count}건
+AI_WELCOME_TITLE,다해줌 AI를 사용해 주셔서 감사합니다!
+AI_WELCOME_SUB,"지원서는 AI가 쓰고, 당신은 확인만 하면 됩니다."
+AI_WELCOME_1_HEAD,AI가 하는 일
+AI_WELCOME_1_BODY,"공고를 모아 오고, 지원서를 대신 써 줍니다. 고쳐 달라고 표시한 칸은 다시 씁니다."
+AI_WELCOME_2_HEAD,당신이 할 일
+AI_WELCOME_2_BODY,"AI가 틀린 칸을 찾아 표시하고, 다 고쳐졌으면 제출만 누르세요."
+AI_WELCOME_3_HEAD,더 좋은 플랜
+AI_WELCOME_3_BODY,"비싼 플랜일수록 더 빠르게 쓰고, 덜 틀리고, 다시 쓰는 기회와 모아 오는 공고가 늘어납니다. Pro부터 공고 검색, Ultra는 메일 알림 정리까지."
+AI_WELCOME_START,시작하기
+MEET_APP,모여봄
+MEET_TITLE,{company} 1차 면접
+MEET_REC,녹화 중
+MEET_PEOPLE,참가자 2
+MEET_SPEAKER,AI 면접관
+MEET_ANSWERS,답변 고르기
+MEET_WAIT,면접관이 말하는 중...
+MEET_CODE,회의 ID {code}
+MEET_LEAVE,나가기
+MEET_PEEK,지원서 훔쳐보기
+AI_PLAN_ROW_ERRORS,오류 {min}~{max}개
+AI_PLAN_ROW_REVISIONS,다시 쓰기 {n}회
+AI_PLAN_ROW_SPEED,작성 {s}초
+AI_PLAN_ROW_POSTINGS,공고 {n}건씩 모아 오기
+AI_PLAN_ROW_FILTER,공고 검색·직무 필터
+AI_PLAN_ROW_MAIL,메일 알림 정리
+TITLE_RECORDS,기록
+TITLE_CREDITS,크레딧
+RECORDS_TITLE,역대 기록
+RECORDS_EMPTY,아직 기록이 없습니다.
+RECORD_RANK,{rank}위
+RECORD_HIRED,{age}세에 {company} 합격
+RECORD_SCORE,총점 {score}점
+ACHIEVEMENTS_TITLE,도전과제
+ACHIEVEMENT_UNLOCKED,도전과제 달성 · {name}
+ACHIEVEMENTS_COUNT,{n} / {total}
+BOOKSHELF_LINE,"당신이 만든 기록입니다. 이번 생의 당신은 아닐 수도요."
+CODEX_TITLE,엔딩 도감
+CODEX_COUNT,{n} / {total}
+CREDITS_TITLE,크레딧
+CREDITS_GAME,게임
+CREDITS_ENGINE,엔진
+CREDITS_FONTS,글꼴
+CREDITS_ART,그림과 모델
+CREDITS_THANKS,감사합니다
+ENDING_RANK,역대 기록 {rank}위
+SETTINGS_WIPE,모든 데이터 초기화
+SETTINGS_WIPE_ASK,"기록, 엔딩 도감, 이어 하기, 설정이 모두 지워집니다."
+LIFE_EFFECT_HEALTH,체력 {value}
+LIFE_EFFECT_PARCEL,{item} 택배
+LIFE_HINT_HEALTH,HP
+LIFE_HINT_MONEY,₩
+APP_STUDY,자격증
+STUDY_NOW,수강 중: {cert}  ·  시험까지 {months}개월
+STUDY_NONE,수강 중인 강의가 없습니다
+STUDY_INFO,"{months}개월  ·  {cost}  ·  합격률 {rate}%"
+STUDY_ENROLL,수강 신청
+STUDY_BUSY,수강 중
+STUDY_HAVE,취득 완료
+STUDY_MAX,MAX
+STATUS_STUDY,공부 중 {months}개월
+PROFILE_NAME_FORMAT,{surname}{given}
+DISCLAIMER_LINE_1,"본 게임에 등장하는 인물, 기업, 단체 및 사건은 모두"
+DISCLAIMER_LINE_2,"'완전히' 허구이며, 실제와 아무런 관련이 없습니다."
+DISCLAIMER_LINE_3,설령 본 게임의 내용이 귀하의 삶과
+DISCLAIMER_LINE_4,"부분적으로 또는 완전히 일치하더라도,"
+DISCLAIMER_LINE_5,이는 전적으로 우연에 의한 것입니다.
+DISCLAIMER_LINE_6,(아마도)
+SETTINGS_LANGUAGE,언어 / Language
+SETTINGS_GRAPHICS,그래픽 품질
+SETTINGS_GRAPHICS_HIGH,높음
+SETTINGS_GRAPHICS_LOW,낮음
+TITLE_MADE_WITH,Made with Godot Engine
+CREDITS_DEVELOPER,개발
+CREDITS_LICENSES,오픈소스 라이선스
+CREDITS_BACK,크레딧으로
+PROFILE_PHONE_FORMAT,010-{a}-{b}
+PROFILE_ADDRESS_FORMAT,{city} {district}
+DEMO_WALL_LINE,결과가 궁금하다면 다운로드판에서!
+DEMO_WALL_GET,다운로드판 받기
+DEMO_WALL_TITLE,타이틀로

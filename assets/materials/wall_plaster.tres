@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/paintedplaster017/paintedplaster017_color.jpg" id="1_08lek"]
+[ext_resource type="Texture2D" path="res://assets/textures/paintedplaster017/paintedplaster017_normalgl.jpg" id="2_sml85"]
+[ext_resource type="Texture2D" path="res://assets/textures/paintedplaster017/paintedplaster017_roughness.jpg" id="3_s2a5v"]
+
+[resource]
+albedo_color = Color(0.93, 0.91, 0.86, 1)
+albedo_texture = ExtResource("1_08lek")
+roughness_texture = ExtResource("3_s2a5v")
+normal_enabled = true
+normal_texture = ExtResource("2_sml85")
+uv1_scale = Vector3(0.6, 0.6, 0.6)
+uv1_triplanar = true
+uv1_world_triplanar = true
+texture_filter = 5

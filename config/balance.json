@@ -1,0 +1,685 @@
+{
+	"time": {
+		"seconds_per_month": 60,
+		"early_months": 12,
+		"early_seconds_per_month": 60,
+		"start_year": 2027,
+		"start_month": 1,
+		"limit_age": 40,
+		"birth_year": 2001,
+		"age_color_darkens_from": 35,
+		"age_color_full_at": 41
+	},
+	"money": {
+		"start": 2000000,
+		"rent": 300000,
+		"rent_raise_rate": 0.1,
+		"hospital_fee": 200000
+	},
+	"sleep": {
+		"months": 1,
+		"heal": 35,
+		"fade_seconds": 0.6,
+		"black_seconds": 1.4,
+		"date_fade_seconds": 0.35
+	},
+	"arrears": {
+		"consecutive_months_to_evict": 3,
+		"early_months_to_evict": 5
+	},
+	"health": {
+		"max": 100,
+		"monthly_drain": 10,
+		"after_collapse": 50,
+		"collapse_ending_count": 4,
+		"low_threshold": 30
+	},
+	"illness": {
+		"cold_chance": 0.05,
+		"cold_chance_low_health": 0.2,
+		"cold_drain_multiplier": 2.0,
+		"heartburn_ramen_streak": 3
+	},
+	"part_time_jobs": [
+		{
+			"id": "flyers",
+			"seconds": 5,
+			"pay": 100000,
+			"health": -6
+		},
+		{
+			"id": "convenience_night",
+			"seconds": 10,
+			"pay": 250000,
+			"health": -15
+		},
+		{
+			"id": "logistics",
+			"seconds": 10,
+			"pay": 380000,
+			"health": -28
+		}
+	],
+	"part_time": {
+		"per_month": 2
+	},
+	"ai_plans": [
+		{
+			"id": "free",
+			"price": 0,
+			"errors_min": 4,
+			"errors_max": 5,
+			"revisions": 1,
+			"loading_seconds": 2.5,
+			"upload_seconds": 1.5,
+			"postings": 5,
+			"filter": false
+		},
+		{
+			"id": "basic",
+			"price": 300000,
+			"errors_min": 2,
+			"errors_max": 4,
+			"revisions": 2,
+			"loading_seconds": 1.8,
+			"upload_seconds": 1.1,
+			"postings": 8,
+			"filter": false
+		},
+		{
+			"id": "pro",
+			"price": 1000000,
+			"errors_min": 1,
+			"errors_max": 2,
+			"revisions": 3,
+			"loading_seconds": 1.1,
+			"upload_seconds": 0.7,
+			"postings": 12,
+			"filter": true
+		},
+		{
+			"id": "ultra",
+			"price": 3000000,
+			"errors_min": 0,
+			"errors_max": 1,
+			"revisions": 4,
+			"loading_seconds": 0.5,
+			"upload_seconds": 0.3,
+			"postings": 16,
+			"filter": true
+		}
+	],
+	"shop": {
+		"delivery_normal_seconds": 60,
+		"delivery_express_seconds": 15,
+		"delivery_express_fee": 3000,
+		"items": [
+			{
+				"id": "water",
+				"category": "drink",
+				"price": 1000,
+				"heal": 3
+			},
+			{
+				"id": "cup_ramen",
+				"category": "food",
+				"price": 1500,
+				"heal": 12
+			},
+			{
+				"id": "triangle_kimbap",
+				"category": "food",
+				"price": 1200,
+				"heal": 6
+			},
+			{
+				"id": "lunch_box",
+				"category": "food",
+				"price": 5000,
+				"heal": 30
+			},
+			{
+				"id": "mom_side_dishes",
+				"category": "food",
+				"price": 30000,
+				"heal": 60
+			},
+			{
+				"id": "energy_drink",
+				"category": "drink",
+				"price": 3000,
+				"heal": 35,
+				"drain_multiplier": 1.5,
+				"effect_months": 1
+			},
+			{
+				"id": "multivitamin",
+				"category": "medicine",
+				"price": 20000,
+				"heal": 0,
+				"drain_multiplier": 0.5,
+				"effect_months": 3
+			},
+			{
+				"id": "cold_medicine",
+				"category": "medicine",
+				"price": 8000,
+				"heal": 0,
+				"cures": "cold"
+			},
+			{
+				"id": "digestive",
+				"category": "medicine",
+				"price": 4000,
+				"heal": 0,
+				"cures": "heartburn"
+			},
+			{
+				"id": "lucky_charm",
+				"category": "etc",
+				"price": 50000,
+				"heal": 0
+			}
+		],
+		"categories": [
+			"food",
+			"drink",
+			"medicine",
+			"etc"
+		],
+		"reviews_shown": 3,
+		"parcel_spacing": 0.32,
+		"unwrap_seconds": 1.0,
+		"shelf_rows": [
+			1.05,
+			1.4
+		],
+		"shelf_width": 0.72,
+		"shelf_heights": {
+			"water": 0.26,
+			"cup_ramen": 0.13,
+			"triangle_kimbap": 0.1,
+			"energy_drink": 0.135,
+			"multivitamin": 0.12,
+			"digestive": 0.1,
+			"lucky_charm": 0.11,
+			"lunch_box": 0.06,
+			"mom_side_dishes": 0.15,
+			"cold_medicine": 0.09
+		},
+		"shelf_widths": {},
+		"shelf_gap": 0.02,
+		"item_yaw": {
+			"triangle_kimbap": 90,
+			"cold_medicine": -90,
+			"mom_side_dishes": 0,
+			"cup_ramen": 180
+		},
+		"parcels_per_row": 3
+	},
+	"postings": {
+		"per_month_min": 12,
+		"per_month_max": 16,
+		"deadline_months_min": 2,
+		"deadline_months_max": 4,
+		"ineligible_ratio": 0.2,
+		"ineligible_ratio_tolerance": 0.04
+	},
+	"application": {
+		"base_pass_chance": {
+			"low": 0.32,
+			"normal": 0.25,
+			"high": 0.18
+		},
+		"penalty_per_error": 0.05,
+		"fail_streak_bonus": 0.05,
+		"fail_streak_max": 10,
+		"major_match_bonus": 0.1,
+		"major_mismatch_penalty": 0.05,
+		"min_chance": 0.05,
+		"age_penalty": [
+			{
+				"from_age": 31,
+				"to_age": 35,
+				"per_year": 0.02
+			},
+			{
+				"from_age": 36,
+				"to_age": 999,
+				"per_year": 0.04
+			}
+		],
+		"tutorial_error_count": 2,
+		"cover_letter_sentences_min": 3,
+		"cover_letter_sentences_max": 5,
+		"result_after_months": 2,
+		"interview_after_months": 1,
+		"rejection_milestones": [
+			5,
+			10
+		],
+		"old_age_years_min": 1,
+		"old_age_years_max": 3,
+		"revisions_max": 2,
+		"ruin_chance": {
+			"free": 1.0,
+			"basic": 0.8,
+			"pro": 0.6,
+			"ultra": 0.4
+		},
+		"perfect_streak_from": 3,
+		"perfect_streak_bonus": 0.05,
+		"error_tiers": [
+			{
+				"from_year": 2027,
+				"types": [
+					"A",
+					"D",
+					"F",
+					"K"
+				]
+			},
+			{
+				"from_year": 2028,
+				"types": [
+					"B",
+					"C",
+					"E",
+					"H"
+				]
+			},
+			{
+				"from_year": 2030,
+				"types": [
+					"G",
+					"I",
+					"J"
+				]
+			}
+		]
+	},
+	"interview": {
+		"start_delay_seconds": 3.0,
+		"sit_seconds": 10.0,
+		"reveal_seconds": 3.0,
+		"clean_seconds": 20.0,
+		"trash_min": 3,
+		"trash_max": 5,
+		"messy_room_trash": 5,
+		"questions": 5,
+		"personal": {
+			"long_search_months": 6,
+			"many_rejections": 5,
+			"age": 30,
+			"tired_health": 40,
+			"interviews_before": 2
+		},
+		"answer_seconds": 10.0,
+		"chars_per_second": 28.0,
+		"line_hold_seconds": 0.9,
+		"qte_min": 2,
+		"qte_max": 3,
+		"qte_seconds": {
+			"net": 3.0,
+			"mute": 1.5,
+			"knock": 6.0,
+			"freeze": 5.0
+		},
+		"net_clicks": 8,
+		"knock_zone": 0.32,
+		"knock_speed": 0.75,
+		"freeze_arrows": 4,
+		"start_score": 65,
+		"trash_penalty": 5,
+		"trash_penalty_max": 20,
+		"qte_fail_penalty": 10,
+		"wrong_answer_penalty": 6,
+		"pass_bar": {
+			"low": [
+				90,
+				170
+			],
+			"normal": [
+				100,
+				180
+			],
+			"high": [
+				110,
+				190
+			]
+		},
+		"experience_per_interview": 10,
+		"experience_max": 100,
+		"result_after_months": 1,
+		"hire_after_months": 1,
+		"health_cost": 10,
+		"webcam_fov_deg": 70
+	},
+	"trash": {
+		"model_size": {
+			"can": 0.12,
+			"bag": 0.32,
+			"laundry": 0.45,
+			"cup": 0.12,
+			"pizza": 0.34
+		}
+	},
+	"traps": {
+		"phishing_start_year": 2027,
+		"phishing_start_month": 7,
+		"phishing_every_months": 6,
+		"scam_posting_start_year": 2028,
+		"scam_posting_ratio": 0.1
+	},
+	"profile": {
+		"internships_min": 0,
+		"internships_max": 1,
+		"internship_months_min": 3,
+		"internship_months_max": 6,
+		"part_time_jobs_min": 1,
+		"part_time_jobs_max": 2,
+		"certificates_min": 1,
+		"certificates_max": 3,
+		"english_score_min": 600,
+		"english_score_max": 950,
+		"tools_min": 2,
+		"tools_max": 4,
+		"gpa_max": 4.5,
+		"high_school_entry_age": 16,
+		"high_school_graduation_age": 19,
+		"university_retake_chance": 0.2,
+		"university_graduation_age": 25,
+		"graduation_months": [
+			2,
+			8
+		],
+		"intern_earliest_months_after_admission": 30,
+		"part_time_months_min": 3,
+		"part_time_months_max": 18,
+		"minor_chance": 0.5,
+		"contest_chance": 0.5,
+		"overseas_chance": 0.15,
+		"gpa_min": 2.8,
+		"gpa_roll_max": 4.3,
+		"volunteer_hours_max": 120,
+		"volunteer_hours_step": 4,
+		"english_score_step": 5
+	},
+	"player": {
+		"walk_speed": 2.0,
+		"eye_height": 1.6,
+		"pitch_limit_deg": 80,
+		"interact_range": 1.8,
+		"monitor_focus_seconds": 0.5,
+		"acceleration": 10.0,
+		"mouse_sensitivity": 0.0022
+	},
+	"intro": {
+		"blur_lod": 3.0,
+		"dim": 0.55,
+		"line_seconds": 1.2,
+		"fade_seconds": 0.6
+	},
+	"score": {
+		"per_application": 10,
+		"per_perfect": 20,
+		"per_document_pass": 100,
+		"per_interview": 200,
+		"per_month": 5,
+		"per_replaced": 1000,
+		"ending_bonus": {
+			"1": 1000,
+			"2": 0,
+			"3": 0,
+			"4": 0,
+			"5": 0,
+			"6": 300
+		}
+	},
+	"ending": {
+		"fade_seconds": 1.5,
+		"line_seconds": 1.8,
+		"line_fade_seconds": 0.6
+	},
+	"disclaimer": {
+		"line_seconds": 1.6,
+		"punchline_pause": 0.8,
+		"hold_seconds": 2.2,
+		"fade_seconds": 0.8
+	},
+	"title": {
+		"camera_up": 0.1,
+		"camera_back": 0.3,
+		"pitch_deg": -6.0,
+		"fov": 70.0,
+		"drift_speed": 0.05,
+		"drift_x": 0.35,
+		"drift_y": 0.15,
+		"blur_lod": 2.5,
+		"dim": 0.35,
+		"name_top": 120,
+		"menu_shift": 60
+	},
+	"settings": {
+		"sensitivity_min": 0.3,
+		"sensitivity_max": 2.0,
+		"default_volume": 1.0
+	},
+	"graphics": {
+		"low_scale_3d": 0.75,
+		"low_shadow_atlas": 1024,
+		"high_shadow_atlas": 4096,
+		"low_directional_shadow": 1024,
+		"high_directional_shadow": 4096,
+		"low_mesh_lod_threshold": 4.0
+	},
+	"debug": {
+		"money_cheat": 1000000
+	},
+	"ui": {
+		"notice_seconds": 1.6,
+		"notice_fade_seconds": 0.4,
+		"desktop_toast_seconds": 1.6,
+		"month_flip_seconds": 0.35,
+		"window_open_seconds": 0.16,
+		"window_close_seconds": 0.12,
+		"window_open_scale": 0.96,
+		"overlay_close_seconds": 0.14,
+		"date_flip_seconds": 0.45,
+		"call_connect_seconds": 0.6,
+		"age_blink_times": 4,
+		"age_blink_seconds": 0.35,
+		"collapse_fade_seconds": 1.2,
+		"collapse_black_seconds": 1.0,
+		"collapse_message_seconds": 5.0,
+		"low_health_fx_seconds": 0.8,
+		"low_health_blur": 2.5,
+		"low_health_desktop_blur": 0.8,
+		"low_health_darken": 0.35,
+		"money_blink_times": 3,
+		"money_blink_seconds": 0.18
+	},
+	"study": {
+		"drain_multiplier": 1.1,
+		"bonus_cap": 0.2,
+		"courses": {
+			"korean_history": {
+				"cost": 50000,
+				"months": 1,
+				"pass_rate": 0.85,
+				"bonus": 0.06
+			},
+			"office_docs": {
+				"cost": 80000,
+				"months": 1,
+				"pass_rate": 0.8,
+				"bonus": 0.07
+			},
+			"biz_writing": {
+				"cost": 70000,
+				"months": 1,
+				"pass_rate": 0.8,
+				"bonus": 0.07
+			},
+			"presentation": {
+				"cost": 60000,
+				"months": 1,
+				"pass_rate": 0.8,
+				"bonus": 0.07
+			},
+			"data_literacy": {
+				"cost": 120000,
+				"months": 2,
+				"pass_rate": 0.7,
+				"bonus": 0.1
+			},
+			"english_speaking": {
+				"cost": 180000,
+				"months": 2,
+				"pass_rate": 0.65,
+				"bonus": 0.12
+			}
+		}
+	},
+	"life_events": {
+		"hint": {
+			"money_big": 50000,
+			"health_big": 8,
+			"cold_health": 10
+		},
+		"chance": 0.4,
+		"first_month": 2,
+		"cooldown_months": 8,
+		"effects": {
+			"mom_allowance": {
+				"money": 100000
+			},
+			"mom_parcel": {
+				"item": "mom_side_dishes"
+			},
+			"dad_call": [
+				{
+					"money": 50000,
+					"health": -6
+				},
+				{}
+			],
+			"friend_wedding": [
+				{
+					"money": -50000
+				},
+				{
+					"health": -5
+				}
+			],
+			"reunion": [
+				{
+					"money": -30000,
+					"health": 8
+				},
+				{}
+			],
+			"old_boss": [
+				{
+					"money": 60000,
+					"health": -10
+				},
+				{}
+			],
+			"flu_notice": [
+				{
+					"money": -20000
+				},
+				{
+					"condition": "cold"
+				}
+			],
+			"management_fee": {
+				"money": -30000
+			},
+			"upstairs_noise": {
+				"health": -6
+			},
+			"student_loan": {
+				"money": -40000
+			},
+			"used_books": {
+				"money": 25000
+			},
+			"survey": {
+				"money": 15000
+			}
+		}
+	},
+	"narrator": {
+		"chars_per_second": 28,
+		"hold_seconds": 4.0,
+		"same_kind_cooldown_seconds": 60.0
+	},
+	"tutorial": {
+		"move_hint_distance": 0.6,
+		"compare_seconds": 3.5
+	},
+	"mail": {
+		"max_mails": 50,
+		"promo_interval_months_min": 2,
+		"promo_interval_months_max": 3,
+		"toast_seconds": 4.0,
+		"toast_max": 3
+	},
+	"job_site": {
+		"start_plan": "free",
+		"work_tick_seconds": 0.05
+	},
+	"review": {
+		"change_glow_seconds": 0.5,
+		"popup_seconds": 0.9,
+		"upload_seconds": 1.5,
+		"upload_stall_chance": 0.2,
+		"upload_stall_seconds": 1.0
+	},
+	"status": {
+		"cold_chance": 0.05,
+		"cold_chance_low_health": 0.2,
+		"cold_drain_multiplier": 2.0,
+		"ramen_streak": 3,
+		"heartburn_heal_multiplier": 0.5
+	},
+	"notices": {
+		"start_year": 2028,
+		"chance": 0.5,
+		"two_from_year": 2030,
+		"two_chance": 0.3,
+		"violation_chance": 0.5,
+		"english_min": 700
+	},
+	"records": {
+		"max": 20
+	},
+	"transitions": {
+		"scene_fade_seconds": 0.35,
+		"panel_fade_seconds": 0.18
+	},
+	"speed_mode": {
+		"seconds_per_month": 45,
+		"early_seconds_per_month": 45,
+		"limit_age": 35
+	},
+	"weather": {
+		"cycle_seconds": 300,
+		"day_share": 0.5,
+		"fade_share": 0.08,
+		"rain_chance": 0.3,
+		"rain_seconds_min": 40,
+		"rain_seconds_max": 90,
+		"rain_fade_seconds": 6,
+		"rain_darkness": 0.5,
+		"night_fill": 0.12,
+		"night_ambient": 0.45,
+		"ceiling_energy": 1.3,
+		"ceiling_day_energy": 0.45
+	},
+	"achievements": {
+		"young_hire_age": 27
+	}
+}
